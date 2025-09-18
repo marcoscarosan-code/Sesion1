@@ -1,0 +1,37 @@
+[{
+  "file": "C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_7\\main.cpp",
+  "directory": "C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_7",
+  "command": "clang++ -c C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_7\\main.cpp -o C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_7\\main.cpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_6\\main.cpp",
+  "directory": "C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_6",
+  "command": "clang++ -c C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_6\\main.cpp -o C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_6\\main.cpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_5\\main.cpp",
+  "directory": "C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_5",
+  "command": "clang++ -c C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_5\\main.cpp -o C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_5\\main.cpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_4\\main.cpp",
+  "directory": "C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_4",
+  "command": "clang++ -c C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_4\\main.cpp -o C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_4\\main.cpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_3\\main.cpp",
+  "directory": "C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_3",
+  "command": "clang++ -c C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_3\\main.cpp -o C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_3\\main.cpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_8\\main.cpp",
+  "directory": "C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_8",
+  "command": "clang++ -c C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_8\\main.cpp -o C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_8\\main.cpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_2\\main.cpp",
+  "directory": "C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_2",
+  "command": "clang++ -c C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_2\\main.cpp -o C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_2\\main.cpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_1\\main.cpp",
+  "directory": "C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_1",
+  "command": "clang++ -c C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_1\\main.cpp -o C:\\Users\\marco\\Documents\\Codelite\\Codelite\\Ejemplo_1\\main.cpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\marco\\Documents\\Codelite\\Codelite\\HolaMundo\\main.cpp",
+  "directory": "C:\\Users\\marco\\Documents\\Codelite\\Codelite\\HolaMundo",
+  "command": "clang++ -c C:\\Users\\marco\\Documents\\Codelite\\Codelite\\HolaMundo\\main.cpp -o C:\\Users\\marco\\Documents\\Codelite\\Codelite\\HolaMundo\\main.cpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }]

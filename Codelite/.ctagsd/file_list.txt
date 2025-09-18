@@ -1,0 +1,9 @@
+C:\Users\marco\Documents\Codelite\Codelite\Ejemplo_7\main.cpp
+C:\Users\marco\Documents\Codelite\Codelite\Ejemplo_6\main.cpp
+C:\Users\marco\Documents\Codelite\Codelite\Ejemplo_5\main.cpp
+C:\Users\marco\Documents\Codelite\Codelite\Ejemplo_4\main.cpp
+C:\Users\marco\Documents\Codelite\Codelite\Ejemplo_3\main.cpp
+C:\Users\marco\Documents\Codelite\Codelite\Ejemplo_8\main.cpp
+C:\Users\marco\Documents\Codelite\Codelite\Ejemplo_2\main.cpp
+C:\Users\marco\Documents\Codelite\Codelite\Ejemplo_1\main.cpp
+C:\Users\marco\Documents\Codelite\Codelite\HolaMundo\main.cpp
